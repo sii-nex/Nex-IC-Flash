@@ -2,26 +2,26 @@
   <img src="https://huggingface.co/nex-agi/Nex-N2.6/resolve/main/assets/nex-logo.svg" alt="Nex-AGI" width="160" />
 </p>
 
-<h1 align="center">Nex-N3-IC-Flash</h1>
+<h1 align="center">Nex-IC-Flash</h1>
 
 <p align="center">
-  💻 <a href="https://github.com/sii-nex/Nex-N3-IC-Flash">GitHub</a>&nbsp; · &nbsp;
-  🤗 <a href="https://huggingface.co/nex-agi/Nex-N3-IC-Flash">Hugging Face</a>&nbsp; · &nbsp;
-  🤖 <a href="https://modelscope.cn/models/nex-agi/Nex-N3-IC-Flash">ModelScope</a>&nbsp; · &nbsp;
+  💻 <a href="https://github.com/sii-nex/Nex-IC-Flash">GitHub</a>&nbsp; · &nbsp;
+  🤗 <a href="https://huggingface.co/nex-agi/Nex-IC-Flash">Hugging Face</a>&nbsp; · &nbsp;
+  🤖 <a href="https://modelscope.cn/models/nex-agi/Nex-IC-Flash">ModelScope</a>&nbsp; · &nbsp;
   🌐 <a href="https://nex-agi.com/">Website</a>
 </p>
 
-Nex-N3-IC-Flash is a multimodal agentic model from Nex-AGI, built on [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit design, digital design and verification, physical design, computational lithography (OPC), and chip testing.
+Nex-IC-Flash is a multimodal agentic model from Nex-AGI, built on [Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) for the semiconductor industry. Engineered to drive circuit simulators and EDA tools in long-horizon workflows, it supports analog circuit design, digital design and verification, physical design, computational lithography (OPC), and chip testing.
 
 ## Highlights
 
-- 🔌 **Analog circuit design:** Nex-N3-IC-Flash scored 81.3 on Analog Design Bench and 35.2 on AnalogPortBench, up from 36.0 and 18.5 for the base model, Qwen3.8-Flash-Next.
-- 🧩 **Digital design and verification:** Nex-N3-IC-Flash scored 90.2 on HWE-Bench v1.1 and 85.4 on CVDP Verified, up from 89.5 and 82.8 for the base model.
-- 🗺️ **Physical design:** Nex-N3-IC-Flash scored 92.8 on PostEDA-Bench, the highest among all compared models, and 93.8 on PDAgent-Bench QA, up from 71.0 and 89.5 for the base model.
+- 🔌 **Analog circuit design:** Nex-IC-Flash scored 81.3 on Analog Design Bench and 35.2 on AnalogPortBench, up from 36.0 and 18.5 for the base model, Qwen3.8-Flash-Next.
+- 🧩 **Digital design and verification:** Nex-IC-Flash scored 90.2 on HWE-Bench v1.1 and 85.4 on CVDP Verified, up from 89.5 and 82.8 for the base model.
+- 🗺️ **Physical design:** Nex-IC-Flash scored 92.8 on PostEDA-Bench, the highest among all compared models, and 93.8 on PDAgent-Bench QA, up from 71.0 and 89.5 for the base model.
 
 ## Performance
 
-| Domain | Benchmark | [Nex-N3-IC](https://huggingface.co/nex-agi/Nex-N3-IC) | [Nex-N3-IC-Flash](https://huggingface.co/nex-agi/Nex-N3-IC-Flash) | Qwen3.8-Flash-Next | GLM-5.3 | DeepSeek-V4.1-Flash-1017 | Kimi-K3.1-Pro | GPT-6.1 Sol | Claude Opus 5.5 |
+| Domain | Benchmark | [Nex-IC](https://huggingface.co/nex-agi/Nex-IC) | [Nex-IC-Flash](https://huggingface.co/nex-agi/Nex-IC-Flash) | Qwen3.8-Flash-Next | GLM-5.3 | DeepSeek-V4.1-Flash-1017 | Kimi-K3.1-Pro | GPT-6.1 Sol | Claude Opus 5.5 |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Analog IC | Analog Design Bench<sup><a href="#benchmark-note-1">1</a></sup> | 90.0 | 81.3 | 36.0 | 32.7 | 77.3 | 88.0 | 90.0 | 97.3 |
 | Analog IC | AnalogPortBench<sup><a href="#benchmark-note-2">2</a></sup> | 53.7 | 35.2 | 18.5 | 18.5 | 25.9 | 50.0 | 53.7 | 53.7 |
@@ -45,8 +45,8 @@ Single node with 8 GPUs:
 
 ```bash
 python -m sglang.launch_server \
-  --model-path /path/to/Nex-N3-IC-Flash \
-  --served-model-name Nex-N3-IC-Flash \
+  --model-path /path/to/Nex-IC-Flash \
+  --served-model-name Nex-IC-Flash \
   --host 0.0.0.0 \
   --port 8000 \
   --tp-size 8 \
@@ -69,17 +69,17 @@ python -m sglang.launch_server \
 
 ### Reasoning effort
 
-Nex-N3-IC-Flash uses thinking mode by default. `reasoning_effort` accepts `low`, `medium` or `xhigh`. The default is `xhigh`, which our evaluations also use.
+Nex-IC-Flash uses thinking mode by default. `reasoning_effort` accepts `low`, `medium` or `xhigh`. The default is `xhigh`, which our evaluations also use.
 
 ## License & Citation
 
-Nex-N3-IC-Flash is released under the [Qwen Community License 1.0](LICENSE).
+Nex-IC-Flash is released under the [Qwen Community License 1.0](LICENSE).
 
 ```bibtex
-@misc{nex_n3_ic_flash,
-  title        = {Nex-N3-IC-Flash},
+@misc{nex_ic_flash,
+  title        = {Nex-IC-Flash},
   author       = {{Nex-AGI}},
   year         = {2026},
-  howpublished = {\url{https://github.com/sii-nex/Nex-N3-IC-Flash}}
+  howpublished = {\url{https://github.com/sii-nex/Nex-IC-Flash}}
 }
 ```
