@@ -1,20 +1,3 @@
----
-library_name: transformers
-license: other
-license_name: qwen-community-1.0
-license_link: LICENSE
-pipeline_tag: image-text-to-text
-base_model: Qwen/Qwen3.8-Flash-Next
-language:
-  - en
-  - zh
-tags:
-  - nex-n3
-  - semiconductor
-  - ic-design
-  - eda
----
-
 <p align="center">
   <img src="https://huggingface.co/nex-agi/Nex-N2.6/resolve/main/assets/nex-logo.svg" alt="Nex-AGI" width="160" />
 </p>
